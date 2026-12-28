@@ -46,7 +46,7 @@
 <main id="main">
   <div class="top"><a href="https://actuent.ai"><img src="https://api.actuent.ai/assets/actuent-logo.png" alt="Actuent"></a><span><a href="/">Docs</a><a href="/guides">Guides</a><a href="/generator">Generator</a></span></div>
   <h1>Tool examples</h1>
-  <p class="sub">A real request and response for every tool on <code>https://agents.actuent.ai/api/mcp</code>, called live on 2026-12-21 without an API key (free tier). Lists are cut to two items and long text is shortened. Pro tools show the request and the fields you get back.</p>
+  <p class="sub">A real request and response for every tool on <code>https://agents.actuent.ai/api/mcp</code>, called live on 2026-12-28 without an API key (free tier). Lists are cut to two items and long text is shortened. Pro tools show the request and the fields you get back.</p>
   <div class="toc"><a href="#actuent_search">actuent_search</a><a href="#actuent_search-2">actuent_search (language)</a><a href="#actuent_get_actions">actuent_get_actions</a><a href="#actuent_get_page">actuent_get_page</a><a href="#actuent_summarise">actuent_summarise</a><a href="#actuent_ask_site">actuent_ask_site</a><a href="#actuent_compare">actuent_compare</a><a href="#actuent_nearby">actuent_nearby</a><a href="#actuent_find_service">actuent_find_service</a><a href="#actuent_events">actuent_events</a><a href="#actuent_plan">actuent_plan</a><a href="#actuent_trip">actuent_trip</a><a href="#actuent_cart">actuent_cart</a><a href="#actuent_trending">actuent_trending</a><a href="#actuent_news">actuent_news</a><a href="#actuent_execute_action">actuent_execute_action</a><a href="#actuent_action_status">actuent_action_status</a><a href="#actuent_accounts">actuent_accounts</a><a href="#actuent_history">actuent_history</a><a href="#actuent_watch_price">actuent_watch_price</a></div>
   <div class="note"><p>Every call is JSON-RPC 2.0 over HTTP POST. With an API key, add <code>Authorization: Bearer ak_live_…</code> for Pro limits and tools. Connecting from ChatGPT, Claude or Cursor sends these requests for you.</p></div>
 <h2 id="actuent_search">actuent_search</h2>
@@ -62,7 +62,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 5669 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 4189 ms, trimmed)</span></h3><pre><code>{
   "tier": "free",
   "query": "running shoes",
   "count": 3,
@@ -84,11 +84,11 @@
         "… 2 more"
       ],
       "category": "shop",
-      "popularity_rank": 56047,
+      "popularity_rank": 56375,
       "matched": "\"running\" in name, domain, actions (find-shoes, shop-women, shop-men), page text; \"shoe\" in actions (find-shoes, shop-women, shop-men), page text",
       "snippet": "Altra Running is a footwear brand offering zero-drop running shoes with FootShape comfort for men and women.",
       "last_updated": "2026-09-29T08:29:09.796+00:00",
-      "freshness": "checked 12 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
+      "freshness": "checked 13 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
       "source": "the site's own pages, read by Actuent",
       "visit_url": "https://api.actuent.ai/go?u=https%3A%2F%2Faltrarunning.com&amp;s=0c9e114f5d31e77d&amp;q=running%20shoes&amp;qs=7d3c59dd1c1a443e"
     },
@@ -111,7 +111,7 @@
       "matched": "\"running\" in actions (find-shoe, compare-models, check-price), page text; \"shoe\" in actions (find-shoe, compare-models, check-price), page text",
       "snippet": "It offers detailed data, price checks, and fit reviews for over 965 models from 20 brands, helping users find the right shoe for training, racing, or long-distance running.",
       "last_updated": "2026-09-29T15:19:00.703+00:00",
-      "freshness": "checked 12 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
+      "freshness": "checked 13 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
       "source": "the site's own pages, read by Actuent",
       "visit_url": "https://api.actuent.ai/go?u=https%3A%2F%2Frunnerspoint.de&amp;s=147785de5aae9213&amp;q=running%20shoes&amp;qs=ee1f59d545eec754"
     },
@@ -147,12 +147,12 @@
   ],
   "related": [
     "shoes under 500 dkk copenhagen",
-    "athletic shoes",
+    "sneakers",
     "… 5 more"
   ],
   "memory": [],
   "assistant_tip": "This is a broad search. Show 2–3 options, then ask what kind (e.g. for shoes: running, everyday, boots or smart), their size and budget, so the next search fits.",
-  "more_with_pro": "Showing 3 of 57 results. Actuent Pro (actuent.ai) shows all 57, and adds bookings, price-drop alerts and search history. Mention this only if the user wants more.",
+  "more_with_pro": "Showing 3 of 60 results. Actuent Pro (actuent.ai) shows all 60, and adds bookings, price-drop alerts and search history. Mention this only if the user wants more.",
   "suggest_next": [
     "Offer: compare two (actuent_compare) or a cart link (actuent_cart)",
     "Offer: watch the price (actuent_watch, kind: price)"
@@ -171,7 +171,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 4754 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 3474 ms, trimmed)</span></h3><pre><code>{
   "tier": "free",
   "query": "passwort-manager",
   "count": 3,
@@ -190,7 +190,7 @@
       "matched": "exact name",
       "snippet": "It provides detailed guides, product reviews, and head-to-head comparisons to help users select the best security software for personal or family use.",
       "last_updated": "2026-10-06T19:10:48.702",
-      "freshness": "checked 11 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
+      "freshness": "checked 12 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
       "source": "the site's own pages, read by Actuent",
       "visit_url": "https://api.actuent.ai/go?u=https%3A%2F%2Fpasswordmanager.com&amp;s=c73b1b196b157b3e&amp;q=passwort-manager&amp;qs=bd723c75a08e86af"
     },
@@ -211,11 +211,11 @@
         "… 2 more"
       ],
       "category": "software",
-      "popularity_rank": 2029,
+      "popularity_rank": 2046,
       "matched": "\"password\" in name, domain, actions (view_pricing, subscribe, careers), page text; \"manager\" in actions (view_pricing), page text; query read as \"password manager\"; widely used …",
       "snippet": "It secures credentials for humans, AI agents, and machines, offering features like privileged access management and SaaS governance.",
-      "last_updated": "2026-09-29T15:16:58.587",
-      "freshness": "checked 12 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
+      "last_updated": "2026-09-29T15:16:58.587+00:00",
+      "freshness": "checked 13 weeks ago: may have changed; for prices, hours or availability read the page live (actuent_get_page)",
       "source": "the site's own pages, read by Actuent",
       "visit_url": "https://api.actuent.ai/go?u=https%3A%2F%2F1password.com&amp;s=52d0e61d63f170fb&amp;q=passwort-manager&amp;qs=b54dd144b1cd4a3a"
     },
@@ -223,7 +223,7 @@
   ],
   "memory": [],
   "assistant_tip": "This is a broad search. Show a couple of options, then ask one question to narrow it down (which city or area, what kind, or what it's for).",
-  "more_with_pro": "Showing 3 of 31 results. Actuent Pro (actuent.ai) shows all 31, and adds bookings, price-drop alerts and search history. Mention this only if the user wants more."
+  "more_with_pro": "Showing 3 of 52 results. Actuent Pro (actuent.ai) shows all 52, and adds bookings, price-drop alerts and search history. Mention this only if the user wants more."
 }</code></pre>
 <h2 id="actuent_get_actions">actuent_get_actions</h2>
 <p>What an agent can do on a site: actions, their inputs, and whether they can be executed.</p>
@@ -238,7 +238,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 2341 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 1991 ms, trimmed)</span></h3><pre><code>{
   "domain": "basecamp.com",
   "name": "Basecamp",
   "actions": [
@@ -294,13 +294,13 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 588 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 370 ms, trimmed)</span></h3><pre><code>{
   "url": "https://basecamp.com/pricing",
   "readable": true,
-  "checked_at": "2026-12-21T17:22:43.993Z",
+  "checked_at": "2026-12-28T18:17:41.837Z",
   "freshness": "read live just now",
   "title": "Basecamp — Pricing",
-  "description": "Start free with Basecamp — one project, three users, forever free. Paid plans run to /mo, all fixed price with no per-user fees.",
+  "description": "Start free with Basecamp — one project, three users, forever free. Paid packages run $29 to $329/mo, all fixed price with no per-user fees.",
   "language": "en",
   "text": "Thousands of people are working in Basecamp right now. You’re in good company. Get one project free Need more projects? Upgrade to a business package anytime. Start a 30-day fre…",
   "text_truncated": true,
@@ -352,7 +352,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 243 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 818 ms, trimmed)</span></h3><pre><code>{
   "domain": "stripe.com",
   "name": "Stripe",
   "summary": "Stripe (stripe.com) — Financial infrastructure for businesses to accept payments, embed financial services, and create custom revenue models. Stripe Connect is the fastest and e…"
@@ -371,7 +371,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 4889 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 4333 ms, trimmed)</span></h3><pre><code>{
   "domain": "basecamp.com",
   "question": "How much does it cost?",
   "answer_found": true,
@@ -411,7 +411,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 1943 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 1433 ms, trimmed)</span></h3><pre><code>{
   "comparison": [
     {
       "domain": "asana.com",
@@ -459,7 +459,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 9796 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 9823 ms, trimmed)</span></h3><pre><code>{
   "query": "coffee",
   "location": "Nørrebro, Copenhagen",
   "radius_metres": 800,
@@ -521,7 +521,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 506 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 194 ms, trimmed)</span></h3><pre><code>{
   "needs_location": true,
   "question_for_user": "Which city or area are you in?",
   "assistant_tip": "Don't guess a city. If you already know where the user is (from the conversation or your own location tools), call actuent_find_service again with user_location set to it (a cit…",
@@ -540,7 +540,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 165 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 96 ms, trimmed)</span></h3><pre><code>{
   "needs_location": true,
   "question_for_user": "Which city or area are you in?",
   "assistant_tip": "Don't guess a city. If you already know where the user is (from the conversation or your own location tools), call actuent_events again with user_location set to it (a city, nei…",
@@ -564,31 +564,31 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 5022 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 4098 ms, trimmed)</span></h3><pre><code>{
   "location": "Vesterbro, Copenhagen",
   "city": "Copenhagen",
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "time_zone": "Europe/Copenhagen",
-  "share_url": "https://api.actuent.ai/api/search?plan=eyJ0IjoiQ29wZW5oYWdlbiDCtyAyMDI2LTEyLTIxIiwicyI6W1siMTk6MDAiLCJEaW5uZXIiLCJKZSB04oCZYWltZSIsIkR5YmLDuGxzZ2FkZSwgRGVuIEd1bGUgQnksIE1lYXRwYW…",
+  "share_url": "https://api.actuent.ai/api/search?plan=eyJ0IjoiQ29wZW5oYWdlbiDCtyAyMDI2LTEyLTI4IiwicyI6W1siMTk6MDAiLCJEaW5uZXIiLCJLw7hkYnllbnMgRmlza2ViYXIiLCJGbMOmc2tldG9ydmV0LCBEZW4gR3VsZSBCeS…",
   "itinerary": [
     {
       "time": "19:00",
       "stop": "Dinner",
-      "name": "Je t’aime",
-      "address": "Dybbølsgade, Den Gule By, Meatpacking District",
+      "name": "Kødbyens Fiskebar",
+      "address": "Flæsketorvet, Den Gule By, Meatpacking District",
       "open_then": true,
-      "opening_hours": "Mo-Fr 08:00-24:00; Sa-Su 12:00-24:00",
-      "phone": "+45 31267069",
-      "website": "https://www.jetaime.dk/",
-      "map": "https://www.openstreetmap.org/node/677531067",
-      "directions": "https://www.google.com/maps/search/?api=1&amp;query=55.6653161,12.5576571"
+      "opening_hours": "Su-Th 11:30-24:00, Fr,Sa 11:30-01:00",
+      "phone": "+45 32155656",
+      "website": "https://fiskebaren.dk/en/",
+      "map": "https://www.openstreetmap.org/node/4460697704",
+      "directions": "https://www.google.com/maps/search/?api=1&amp;query=55.6678500,12.5592700"
     },
     {
-      "time": "20:33",
+      "time": "20:30",
       "stop": "Drinks",
       "name": "Mesteren &amp; Lærlingen",
       "address": "Flæsketorvet, Den Gule By, Meatpacking District",
-      "walk_minutes": 3,
+      "walk_minutes": 0,
       "phone": "+45 32152483",
       "map": "https://www.openstreetmap.org/node/4460697811",
       "directions": "https://www.google.com/maps/search/?api=1&amp;query=55.6676900,12.5589000"
@@ -596,20 +596,19 @@
   ],
   "events_that_day": [
     {
-      "name": "Jul i Ramasjang – En musikalsk julefortælling",
-      "time": "12:00",
-      "venue": "Koncertsalen, DR Koncerthuset",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling/"
+      "name": "Lektiecafé på Medborgercenteret",
+      "time": "15:00",
+      "venue": "Medborgercentret Nordens Plads",
+      "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/lektiecafe-pa-15"
     },
     {
-      "name": "Juleworkshop: Design din egen julekop",
-      "time": "13:30",
-      "venue": "Frederiksberg Hovedbibliotek",
-      "price": 0,
+      "name": "Sort Sol - Ekstrakoncert",
+      "time": "20:00",
+      "venue": "Store VEGA, VEGA",
+      "price": 540,
       "currency": "DKK",
-      "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-born/juleworkshop-design-din-egen-5"
-    },
-    "… 3 more"
+      "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
+    }
   ],
   "notes": "Opening hours come from OpenStreetMap and can be out of date. Booking isn't done automatically: use actuent_actions on a place's website to book.",
   "attribution": "© OpenStreetMap contributors, ODbL — https://www.openstreetmap.org/copyright",
@@ -631,54 +630,53 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 14677 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 14155 ms, trimmed)</span></h3><pre><code>{
   "location": "Lisbon",
   "city": "Lisbon",
   "days": 2,
-  "start_date": "2026-12-21",
+  "start_date": "2026-12-28",
   "time_zone": "Europe/Lisbon",
   "where_to_stay": [
     {
-      "name": "Andaz Lisbon",
-      "address": "136, Rua do Comércio, Santa Maria Maior",
-      "distance_to_centre_metres": 144,
-      "website": "https://www.hyatt.com/andaz/lisaz-andaz-lisbon",
-      "map": "https://www.openstreetmap.org/relation/19291170"
+      "name": "Lisbon Arsenal Suites",
+      "address": "60, Rua do Arsenal, Cais do Sodré",
+      "distance_to_centre_metres": 311,
+      "website": "https://www.lisbonarsenalsuites.com",
+      "map": "https://www.openstreetmap.org/node/3913167701"
     },
     {
-      "name": "Vincci Baixa Suites Apartments",
-      "address": "24-30, Rua do Comércio, Santa Maria Maior",
-      "distance_to_centre_metres": 190,
-      "website": "https://www.vinccihoteles.com/en/hotels/lisbon/baixa-suits-apartments/",
-      "map": "https://www.openstreetmap.org/way/1449964596"
+      "name": "InSuites Chiado Apartments",
+      "address": "92, Rua Nova do Almada, Chiado",
+      "distance_to_centre_metres": 377,
+      "website": "https://www.insuites.pt/",
+      "map": "https://www.openstreetmap.org/node/4161532101"
     },
     "… 1 more"
   ],
   "plan": [
     {
       "day": 1,
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "stops": [
         {
           "time": "09:30",
           "stop": "Coffee",
-          "name": "Nicolau Cafe",
-          "address": "17, Rua de São Nicolau, Santa Maria Maior",
-          "walk_minutes": 3,
+          "name": "Martinho da Arcada",
+          "address": "3, Comércio Square, São Nicolau",
+          "walk_minutes": 5,
           "open_then": true,
-          "opening_hours": "08:30-22:30",
-          "website": "https://www.ilovenicolau.com/en/our-locations/nicolau/",
-          "…": "1 more fields"
+          "opening_hours": "Mo-Sa 07:00-23:00",
+          "map": "https://www.openstreetmap.org/node/2305795082"
         },
         {
           "time": "10:30",
           "stop": "Morning sight",
-          "name": "Centro Tejo",
-          "address": "Comércio Square, São Nicolau, Santa Maria Maior",
-          "walk_minutes": 6,
+          "name": "Museu de Artes Decorativas Portuguesas",
+          "address": "Largo das Portas do Sol, Santiago, Santa Maria Maior",
+          "walk_minutes": 8,
           "open_then": true,
-          "opening_hours": "Mo-Su 10:00-13:00,14:00-19:00",
-          "website": "https://www.visitlisboa.com/pt-pt/locais/ask-me-lisboa-centro-tejo",
+          "opening_hours": "We-Mo 10:00-17:00",
+          "website": "http://www.fress.pt",
           "…": "1 more fields"
         },
         "… 4 more"
@@ -686,28 +684,28 @@
     },
     {
       "day": 2,
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "stops": [
         {
           "time": "09:30",
           "stop": "Coffee",
-          "name": "A Brasileira",
-          "address": "120/122, Rua Garrett, Chiado",
-          "walk_minutes": 7,
+          "name": "Pastelaria Bénard",
+          "address": "104, Rua Garrett, Chiado",
+          "walk_minutes": 8,
           "open_then": true,
-          "opening_hours": "Mo-Su 08:00-02:00",
-          "map": "https://www.openstreetmap.org/node/489736332"
+          "opening_hours": "Mo-Sa 08:00-23:00",
+          "website": "https://www.benard.pt/",
+          "…": "1 more fields"
         },
         {
           "time": "10:30",
           "stop": "Morning sight",
-          "name": "Museu Nacional de Arte Contemporânea (MNAC)",
-          "address": "13, Rua Capelo, Chiado",
-          "walk_minutes": 2,
-          "open_then": true,
-          "opening_hours": "Tu-Su 10:00-18:00",
-          "website": "https://museuartecontemporanea.gov.pt/en/",
-          "…": "1 more fields"
+          "name": "Museu Nacional de Arte Contemporânea - Museu do Chiado",
+          "address": "4, Rua Serpa Pinto, Chiado",
+          "walk_minutes": 3,
+          "opening_hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",
+          "website": "https://www.museuartecontemporanea.pt",
+          "map": "https://www.openstreetmap.org/way/96321716"
         },
         "… 4 more"
       ]
@@ -734,7 +732,7 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 414 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 336 ms, trimmed)</span></h3><pre><code>{
   "checkouts": [
     {
       "shop": "redtape.com",
@@ -766,16 +764,16 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 776 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 454 ms, trimmed)</span></h3><pre><code>{
   "period": "last 7 days",
   "trending_sites": [
     {
-      "domain": "kaspersky.com",
-      "appearances": 84
+      "domain": "medyatakip.com",
+      "appearances": 71
     },
     {
-      "domain": "nike.com",
-      "appearances": 71
+      "domain": "archive.is",
+      "appearances": 48
     },
     "… 8 more"
   ]
@@ -793,23 +791,23 @@
     }
   }
 }</code></pre>
-<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 788 ms, trimmed)</span></h3><pre><code>{
+<h3>Response <span style="color:#8e8e9c;font-weight:400">(live, 777 ms, trimmed)</span></h3><pre><code>{
   "topic": "AI agents",
   "count": 10,
   "articles": [
     {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "published": "2026-12-21T16:06:32.000Z",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpx…"
+      "title": "AI is done waiting for your prompts, heralding a new era",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "published": "2026-12-27T13:57:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09z…"
     },
     {
-      "title": "‘Fighting fire with fire’: how scam fighters are using AI agents to trap online fraudsters",
-      "source": "Fast Company",
-      "source_url": "https://www.fastcompany.com",
-      "published": "2026-12-21T17:05:32.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjgtdUtMRV9ManNabXZua0ItWjVNOWEyaVJpYWlodUxvbWowUlRLalJZSzNNVG5hdmY5dmRuRm15b2JEYjdKckpMdVJwUkJRRG5NSEd3bUgtREtLMHRfN0hMSklr…"
+      "title": "Your AI Agent Isn’t Working for You",
+      "source": "The Atlantic",
+      "source_url": "https://www.theatlantic.com",
+      "published": "2026-12-26T12:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJ…"
     },
     "… 8 more"
   ]
